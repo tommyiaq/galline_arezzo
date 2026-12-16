@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#c9e8f4">
+  <meta name="description" content="Il Gran Galà delle Galline più Belle d'Italia ti aspetta ad Arezzo il 10 giugno 2027.">
+  <title>Gran Galà delle Galline — Arezzo, 10 giugno 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #303e39;
+      --pink: #e86d98;
+      --pink-dark: #cb4777;
+      --cream: #fffaf0;
+      --grass: #83b66b;
+      --grass-dark: #609452;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--cream);
+      font-family: "DM Sans", sans-serif;
+    }
+
+    a { color: inherit; }
+
+    .hero {
+      position: relative;
+      min-height: 780px;
+      height: 100svh;
+      max-height: 1100px;
+      overflow: hidden;
+      isolation: isolate;
+      background: linear-gradient(180deg, #c9e8f4 0%, #e7f3e8 74%, #b8d89c 100%);
+    }
+
+    .sun {
+      position: absolute;
+      top: 14%;
+      right: 15%;
+      width: 100px;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: #ffe4a0;
+      box-shadow: 0 0 0 16px #ffe4a02b, 0 0 75px #ffedb9;
+    }
+
+    .cloud {
+      position: absolute;
+      top: 19%;
+      left: -210px;
+      width: 140px;
+      height: 38px;
+      border-radius: 50px;
+      background: #ffffffc9;
+      filter: drop-shadow(0 7px 10px #557d8b12);
+      animation: cloud-drift 48s linear infinite;
+    }
+
+    .cloud::before,
+    .cloud::after {
+      content: "";
+      position: absolute;
+      bottom: 10px;
+      border-radius: 50%;
+      background: inherit;
+    }
+
+    .cloud::before { left: 22px; width: 54px; height: 54px; }
+    .cloud::after { left: 65px; width: 72px; height: 72px; }
+    .cloud-two { top: 32%; animation-duration: 65s; animation-delay: -27s; transform: scale(.7); }
+    .cloud-three { top: 12%; animation-duration: 58s; animation-delay: -43s; transform: scale(.48); }
+
+    @keyframes cloud-drift {
+      from { left: -220px; }
+      to { left: calc(100% + 180px); }
+    }
+
+    .nav {
+      position: relative;
+      z-index: 4;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: min(1120px, calc(100% - 64px));
+      margin: 0 auto;
+      padding: 28px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      font-weight: 800;
+      letter-spacing: -.04em;
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      display: grid;
+      width: 40px;
+      height: 40px;
+      place-items: center;
+      border-radius: 50%;
+      background: #fff7e8;
+      font-size: 22px;
+    }
+
+    .nav-link {
+      padding: 11px 20px;
+      border: 1px solid #ffffffb8;
+      border-radius: 30px;
+      background: #ffffff57;
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background .2s, transform .2s;
+    }
+
+    .nav-link:hover { transform: translateY(-2px); background: #fff; }
+
+    .hero-copy {
+      position: relative;
+      z-index: 2;
+      width: min(1120px, calc(100% - 64px));
+      margin: 65px auto 0;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 18px;
+      color: #536e5e;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .17em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 22px;
+      height: 2px;
+      background: var(--pink);
+    }
+
+    h1, h2, h3, p { margin-top: 0; }
+
+    h1 {
+      max-width: 700px;
+      margin-bottom: 20px;
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(52px, 7.3vw, 94px);
+      font-weight: 700;
+      letter-spacing: -.065em;
+      line-height: .99;
+    }
+
+    h1 span { color: var(--pink-dark); }
+
+    .intro {
+      max-width: 420px;
+      margin-bottom: 25px;
+      color: #596a60;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .button {
+      display: inline-flex;
+      min-height: 48px;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 0 21px;
+      border-radius: 28px;
+      background: var(--pink);
+      box-shadow: 0 7px 18px #d0527e35;
+      color: white;
+      font-size: 13px;
+      font-weight: 800;
+      text-decoration: none;
+      transition: transform .2s, background .2s;
+    }
+
+    .button:hover { transform: translateY(-2px); background: var(--pink-dark); }
+    .date-note { color: #596a60; font-size: 12px; font-weight: 700; }
+
+    .hill {
+      position: absolute;
+      z-index: -1;
+      right: -7%;
+      bottom: 26%;
+      width: 72%;
+      height: 25%;
+      border-radius: 50% 50% 0 0 / 80% 80% 0 0;
+      background: #a7cf91;
+    }
+
+    .hill-back {
+      right: auto;
+      bottom: 27%;
+      left: -14%;
+      width: 67%;
+      height: 22%;
+      background: #bdd9a2;
+    }
+
+    .town {
+      position: absolute;
+      z-index: 0;
+      bottom: 28%;
+      left: 50%;
+      display: flex;
+      align-items: flex-end;
+      gap: 9px;
+      opacity: .46;
+      transform: translateX(-50%);
+    }
+
+    .tower {
+      position: relative;
+      width: 30px;
+      height: 100px;
+      background: #f5efd8;
+      clip-path: polygon(0 18%, 50% 0, 100% 18%, 100% 100%, 0 100%);
+    }
+
+    .tower::after {
+      position: absolute;
+      inset: 34px 8px 0;
+      background: repeating-linear-gradient(180deg, #b8886e 0 9px, transparent 9px 20px);
+      content: "";
+    }
+
+    .building {
+      width: 82px;
+      height: 70px;
+      background: repeating-linear-gradient(90deg, #f8efd9 0 20px, #d9bc94 20px 24px);
+      clip-path: polygon(0 15%, 50% 0, 100% 15%, 100% 100%, 0 100%);
+    }
+
+    .building.small { width: 62px; height: 53px; }
+
+    .meadow {
+      position: absolute;
+      z-index: 1;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      height: 30%;
+      min-height: 208px;
+      background: linear-gradient(180deg, #91bd74 0%, #83b66b 45%, #72a65d 100%);
+    }
+
+    .meadow::before {
+      position: absolute;
+      top: -34px;
+      right: -3%;
+      left: -3%;
+      height: 72px;
+      border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+      background: #91bd74;
+      content: "";
+    }
+
+    .grass {
+      position: absolute;
+      top: 12px;
+      right: 0;
+      left: 0;
+      height: 34px;
+      background: repeating-linear-gradient(104deg, transparent 0 18px, #639d58 19px 21px, transparent 22px 39px);
+      opacity: .56;
+    }
+
+    .grain {
+      position: absolute;
+      width: 7px;
+      height: 24px;
+      border-radius: 70% 30%;
+      background: #f5d477;
+      box-shadow: 5px -5px 0 -1px #f5d477, -4px -9px 0 -1px #f5d477;
+      transform: rotate(38deg);
+    }
+
+    .grain-one { top: 39%; left: 14%; }
+    .grain-two { top: 60%; left: 35%; transform: rotate(72deg) scale(.8); }
+    .grain-three { top: 43%; right: 21%; transform: rotate(20deg) scale(.9); }
+    .grain-four { top: 68%; right: 9%; transform: rotate(62deg) scale(.7); }
+
+    .chicken {
+      position: absolute;
+      z-index: 2;
+      bottom: 41px;
+      width: 142px;
+      transform-origin: 50% 100%;
+      animation: chicken-step 3.2s ease-in-out infinite;
+    }
+
+    .chicken svg { display: block; width: 100%; overflow: visible; }
+    .chicken-one { left: 13%; }
+    .chicken-two { left: 41%; width: 124px; animation-delay: -.8s; }
+    .chicken-three { right: 11%; width: 150px; animation-delay: -1.7s; }
+
+    .chicken-two svg { transform: scaleX(-1); }
+    .chicken-three svg { transform: scaleX(-1); }
+
+    .head {
+      transform-box: fill-box;
+      transform-origin: 50% 70%;
+      animation: peck 1.15s ease-in-out infinite;
+    }
+
+    .chicken-two .head { animation-delay: -.35s; }
+    .chicken-three .head { animation-delay: -.7s; }
+
+    @keyframes peck {
+      0%, 28%, 100% { transform: rotate(0deg) translateY(0); }
+      44%, 66% { transform: rotate(27deg) translateY(11px); }
+      82% { transform: rotate(-8deg) translateY(-2px); }
+    }
+
+    @keyframes chicken-step {
+      0%, 100% { translate: 0 0; }
+      50% { translate: 0 -3px; }
+    }
+
+    .chicken-shadow {
+      position: absolute;
+      bottom: 31px;
+      width: 88px;
+      height: 15px;
+      border-radius: 50%;
+      background: #4a784c30;
+    }
+
+    .shadow-one { left: calc(13% + 28px); }
+    .shadow-two { left: calc(41% + 18px); width: 78px; }
+    .shadow-three { right: calc(11% + 30px); width: 92px; }
+
+    .hero-caption {
+      position: absolute;
+      z-index: 3;
+      right: max(32px, calc((100% - 1120px) / 2));
+      bottom: 25px;
+      color: #f8ffed;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .content {
+      padding: 88px 24px 96px;
+      background: var(--cream);
+    }
+
+    .content-inner { width: min(1000px, 100%); margin: 0 auto; }
+
+    .section-heading {
+      max-width: 610px;
+      margin: 0 auto 43px;
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 12px;
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(34px, 4vw, 48px);
+      letter-spacing: -.045em;
+      line-height: 1.1;
+    }
+
+    .section-heading p { color: #69766b; font-size: 14px; line-height: 1.7; }
+
+    .details {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .detail-card {
+      min-height: 178px;
+      padding: 25px;
+      border: 1px solid #eee8d8;
+      border-radius: 18px;
+      background: #fffdf7;
+    }
+
+    .detail-icon {
+      display: grid;
+      width: 40px;
+      height: 40px;
+      margin-bottom: 17px;
+      place-items: center;
+      border-radius: 13px;
+      background: #fbe4eb;
+      font-size: 19px;
+    }
+
+    .detail-card h3 { margin-bottom: 6px; font-size: 14px; }
+    .detail-card p { margin-bottom: 0; color: #758076; font-size: 12px; line-height: 1.6; }
+
+    .closing {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      margin-top: 60px;
+      padding: 32px 38px;
+      border-radius: 20px;
+      background: #f6e8d2;
+    }
+
+    .closing h2 { margin: 0 0 5px; font-size: 27px; }
+    .closing p { margin: 0; color: #69766b; font-size: 13px; }
+    .closing .button { flex: 0 0 auto; }
+
+    footer {
+      padding: 23px;
+      background: #344a3d;
+      color: #e6eedf;
+      font-size: 11px;
+      text-align: center;
+    }
+
+    @media (max-width: 700px) {
+      .hero { min-height: 740px; height: 100svh; max-height: 920px; }
+      .nav, .hero-copy { width: calc(100% - 40px); }
+      .nav { padding: 20px 0; }
+      .brand { font-size: 13px; }
+      .brand-mark { width: 35px; height: 35px; font-size: 19px; }
+      .nav-link { padding: 9px 13px; font-size: 11px; }
+      .hero-copy { margin-top: 63px; }
+      h1 { max-width: 500px; font-size: clamp(52px, 13vw, 76px); }
+      .intro { max-width: 340px; font-size: 14px; }
+      .sun { top: 12%; right: 9%; width: 70px; }
+      .hill { bottom: 28%; width: 95%; }
+      .hill-back { bottom: 28%; width: 82%; }
+      .town { bottom: 29%; transform: translateX(-50%) scale(.78); }
+      .meadow { height: 29%; min-height: 205px; }
+      .chicken { bottom: 39px; width: 112px; }
+      .chicken-one { left: 1%; }
+      .chicken-two { left: 37%; width: 105px; }
+      .chicken-three { right: 0; width: 116px; }
+      .shadow-one { left: calc(1% + 18px); }
+      .shadow-two { left: calc(37% + 13px); width: 68px; }
+      .shadow-three { right: calc(0% + 12px); width: 75px; }
+      .hero-caption { right: 20px; bottom: 17px; font-size: 8px; }
+      .content { padding: 65px 20px; }
+      .details { grid-template-columns: 1fr; gap: 10px; }
+      .detail-card { display: grid; min-height: 0; grid-template-columns: 42px 1fr; column-gap: 13px; padding: 17px; }
+      .detail-icon { grid-row: span 2; margin-bottom: 0; }
+      .detail-card h3 { align-self: end; margin-bottom: 3px; }
+      .closing { align-items: flex-start; flex-direction: column; margin-top: 38px; padding: 25px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero" id="inizio" aria-labelledby="titolo">
+      <div class="sun" aria-hidden="true"></div>
+      <div class="cloud" aria-hidden="true"></div>
+      <div class="cloud cloud-two" aria-hidden="true"></div>
+      <div class="cloud cloud-three" aria-hidden="true"></div>
+
+      <nav class="nav" aria-label="Navigazione principale">
+        <a class="brand" href="#inizio"><span class="brand-mark" aria-hidden="true">🐔</span> Gran Galà delle Galline</a>
+        <a class="nav-link" href="#evento">Scopri l'evento <span aria-hidden="true">↗</span></a>
+      </nav>
+
+      <div class="hero-copy">
+        <p class="eyebrow">Una giornata da vere star</p>
+        <h1 id="titolo">La gallina<br>più bella<br><span>d'Italia.</span></h1>
+        <p class="intro">Piume in festa, passerella e tanto grano. La competizione più adorabile dell'anno arriva ad Arezzo!</p>
+        <div class="hero-actions">
+          <a class="button" href="#evento">Vieni a fare il tifo <span aria-hidden="true">→</span></a>
+          <span class="date-note">10 giugno 2027 · Arezzo</span>
+        </div>
+      </div>
+
+      <div class="hill hill-back" aria-hidden="true"></div>
+      <div class="hill" aria-hidden="true"></div>
+      <div class="town" aria-hidden="true">
+        <div class="building small"></div>
+        <div class="building"></div>
+        <div class="tower"></div>
+        <div class="building small"></div>
+        <div class="building"></div>
+      </div>
+
+      <div class="meadow" aria-label="Tre galline in tutù rosa beccano allegramente il grano nel prato">
+        <div class="grass" aria-hidden="true"></div>
+        <span class="grain grain-one" aria-hidden="true"></span>
+        <span class="grain grain-two" aria-hidden="true"></span>
+        <span class="grain grain-three" aria-hidden="true"></span>
+        <span class="grain grain-four" aria-hidden="true"></span>
+
+        <div class="chicken-shadow shadow-one" aria-hidden="true"></div>
+        <div class="chicken-shadow shadow-two" aria-hidden="true"></div>
+        <div class="chicken-shadow shadow-three" aria-hidden="true"></div>
+
+        <div class="chicken chicken-one" aria-hidden="true">
+          <svg viewBox="0 0 150 140" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="70" cy="82" rx="43" ry="37" fill="#fff9ed"/>
+            <ellipse cx="70" cy="89" rx="24" ry="17" fill="#f3e3cb"/>
+            <path d="M37 68c-13 0-23-8-27-17 14 1 24 6 31 16M38 81C19 83 11 77 5 69c15-2 27 1 38 8" fill="#fff9ed"/>
+            <path d="M45 102c15 7 37 8 53-1l17 22c-25 15-63 14-86-1z" fill="#f28db0"/>
+            <path d="m43 101 5 18m10-16 2 22m11-21-1 22m13-24-4 22m16-26-8 22m-44-11c21 10 54 10 74-1" fill="none" stroke="#fff4f7" stroke-width="3" stroke-linecap="round"/>
+            <path d="M62 112v12m23-12v12m-13-1-8 4m28-4 8 4" fill="none" stroke="#d99045" stroke-width="4" stroke-linecap="round"/>
+            <g class="head">
+              <path d="M52 68c-8-25 1-51 26-55 25-4 41 16 35 39-4 15-16 23-32 25z" fill="#fff9ed"/>
+              <path d="M71 17c-2-9 4-15 9-14 4 2 3 8 0 13 7-8 15-6 15 0 0 4-5 8-11 9z" fill="#ed6e7c"/>
+              <circle cx="97" cy="34" r="3.3" fill="#38433a"/>
+              <path d="m110 39 22 7-21 7z" fill="#e9a43e"/>
+              <path d="M105 54c9 3 13 0 17-3-3 10-13 15-20 10z" fill="#f09ca0"/>
+            </g>
+            <path d="M33 53c-8-6-10-14-6-18 5 4 7 10 6 18m-8 4c-9-3-13-9-11-14 6 2 10 7 11 14" fill="#fff9ed"/>
+          </svg>
+        </div>
+
+        <div class="chicken chicken-two" aria-hidden="true">
+          <svg viewBox="0 0 150 140" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="70" cy="82" rx="43" ry="37" fill="#fff9ed"/>
+            <ellipse cx="70" cy="89" rx="24" ry="17" fill="#f3e3cb"/>
+            <path d="M37 68c-13 0-23-8-27-17 14 1 24 6 31 16M38 81C19 83 11 77 5 69c15-2 27 1 38 8" fill="#fff9ed"/>
+            <path d="M45 102c15 7 37 8 53-1l17 22c-25 15-63 14-86-1z" fill="#f28db0"/>
+            <path d="m43 101 5 18m10-16 2 22m11-21-1 22m13-24-4 22m16-26-8 22m-44-11c21 10 54 10 74-1" fill="none" stroke="#fff4f7" stroke-width="3" stroke-linecap="round"/>
+            <path d="M62 112v12m23-12v12m-13-1-8 4m28-4 8 4" fill="none" stroke="#d99045" stroke-width="4" stroke-linecap="round"/>
+            <g class="head">
+              <path d="M52 68c-8-25 1-51 26-55 25-4 41 16 35 39-4 15-16 23-32 25z" fill="#fff9ed"/>
+              <path d="M71 17c-2-9 4-15 9-14 4 2 3 8 0 13 7-8 15-6 15 0 0 4-5 8-11 9z" fill="#ed6e7c"/>
+              <circle cx="97" cy="34" r="3.3" fill="#38433a"/>
+              <path d="m110 39 22 7-21 7z" fill="#e9a43e"/>
+              <path d="M105 54c9 3 13 0 17-3-3 10-13 15-20 10z" fill="#f09ca0"/>
+            </g>
+            <path d="M33 53c-8-6-10-14-6-18 5 4 7 10 6 18m-8 4c-9-3-13-9-11-14 6 2 10 7 11 14" fill="#fff9ed"/>
+          </svg>
+        </div>
+
+        <div class="chicken chicken-three" aria-hidden="true">
+          <svg viewBox="0 0 150 140" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="70" cy="82" rx="43" ry="37" fill="#fff9ed"/>
+            <ellipse cx="70" cy="89" rx="24" ry="17" fill="#f3e3cb"/>
+            <path d="M37 68c-13 0-23-8-27-17 14 1 24 6 31 16M38 81C19 83 11 77 5 69c15-2 27 1 38 8" fill="#fff9ed"/>
+            <path d="M45 102c15 7 37 8 53-1l17 22c-25 15-63 14-86-1z" fill="#f28db0"/>
+            <path d="m43 101 5 18m10-16 2 22m11-21-1 22m13-24-4 22m16-26-8 22m-44-11c21 10 54 10 74-1" fill="none" stroke="#fff4f7" stroke-width="3" stroke-linecap="round"/>
+            <path d="M62 112v12m23-12v12m-13-1-8 4m28-4 8 4" fill="none" stroke="#d99045" stroke-width="4" stroke-linecap="round"/>
+            <g class="head">
+              <path d="M52 68c-8-25 1-51 26-55 25-4 41 16 35 39-4 15-16 23-32 25z" fill="#fff9ed"/>
+              <path d="M71 17c-2-9 4-15 9-14 4 2 3 8 0 13 7-8 15-6 15 0 0 4-5 8-11 9z" fill="#ed6e7c"/>
+              <circle cx="97" cy="34" r="3.3" fill="#38433a"/>
+              <path d="m110 39 22 7-21 7z" fill="#e9a43e"/>
+              <path d="M105 54c9 3 13 0 17-3-3 10-13 15-20 10z" fill="#f09ca0"/>
+            </g>
+            <path d="M33 53c-8-6-10-14-6-18 5 4 7 10 6 18m-8 4c-9-3-13-9-11-14 6 2 10 7 11 14" fill="#fff9ed"/>
+          </svg>
+        </div>
+      </div>
+      <p class="hero-caption">Le aspiranti miss sono già al lavoro ✦</p>
+    </section>
+
+    <section class="content" id="evento" aria-labelledby="info-title">
+      <div class="content-inner">
+        <div class="section-heading">
+          <p class="eyebrow">Segna la data, porta il tifo</p>
+          <h2 id="info-title">Un giorno da ricordare.<br>Una corona da conquistare.</h2>
+          <p>Il prato si trasforma in passerella: vieni a conoscere le concorrenti, ammirare i loro tutù e scoprire chi porterà a casa il titolo.</p>
+        </div>
+
+        <div class="details">
+          <article class="detail-card">
+            <span class="detail-icon" aria-hidden="true">📅</span>
+            <h3>Giovedì, 10 giugno 2027</h3>
+            <p>Una giornata intera dedicata alle galline più belle d'Italia.</p>
+          </article>
+          <article class="detail-card">
+            <span class="detail-icon" aria-hidden="true">📍</span>
+            <h3>Arezzo, Toscana</h3>
+            <p>Tra colline, buonumore e un prato tutto da becchettare.</p>
+          </article>
+          <article class="detail-card">
+            <span class="detail-icon" aria-hidden="true">👑</span>
+            <h3>La grande competizione</h3>
+            <p>Piumaggio, portamento e personalità: la giuria è pronta!</p>
+          </article>
+        </div>
+
+        <div class="closing">
+          <div>
+            <h2>Chi sarà la regina del pollaio?</h2>
+            <p>Preparati a fare il tifo. Ci vediamo ad Arezzo!</p>
+          </div>
+          <a class="button" href="#inizio">Torna in cima <span aria-hidden="true">↑</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>Gran Galà delle Galline più Belle d'Italia · Arezzo · 10 giugno 2027</footer>
+</body>
+</html>
